@@ -1,4 +1,10 @@
 # ResumeMatch AI
+## Live Demo
+
+[Visit ResumeMatch AI](https://resumematch-ai-dusky.vercel.app/)
+
+The public deployment demonstrates the application using example reports.
+Live Gemini AI analysis is available in the local development version.
 
 An AI-powered resume analysis and job matching application,
 built with React, Express and Google Gemini.
