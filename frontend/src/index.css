@@ -1,0 +1,161 @@
+/* Fonts load from Google Fonts. Delete this line to use system fonts instead. */
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600;700&display=swap');
+
+/* ---------- Design tokens ---------- */
+
+:root {
+  --font-body: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Schibsted Grotesk', 'Public Sans', system-ui, sans-serif;
+
+  --radius-small: 6px;
+  --radius-medium: 10px;
+  --radius-large: 18px;
+  --header-height: 68px;
+
+  /* Dark theme (default) */
+  color-scheme: dark;
+  --page: #0b1233;
+  --surface: #131c45;
+  --surface-raised: #1b2658;
+  --field: #0e1639;
+  --line: #2b376c;
+  --line-strong: #6a78b8;
+  --text: #eceffc;
+  --text-muted: #adb7dd;
+  --indigo: #aab0ff;
+  --indigo-soft: #252e6b;
+  --button: #5a56e8;
+  --button-hover: #6c69f0;
+  --button-text: #ffffff;
+  --emerald: #4adea6;
+  --emerald-soft: #0f4a4a;
+  --danger: #ff9ba8;
+  --danger-soft: #3d1c40;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --page: #eef1fb;
+  --surface: #ffffff;
+  --surface-raised: #e2e7f9;
+  --field: #ffffff;
+  --line: #cfd6ef;
+  --line-strong: #7681b0;
+  --text: #0f1a47;
+  --text-muted: #4b5684;
+  --indigo: #4338ca;
+  --indigo-soft: #e2e2fd;
+  --button: #4338ca;
+  --button-hover: #362bb0;
+  --button-text: #ffffff;
+  --emerald: #046c4e;
+  --emerald-soft: #bff0da;
+  --danger: #b4233c;
+  --danger-soft: #fde7ea;
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-padding-top: calc(var(--header-height) + 16px);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-width: 300px;
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+p,
+li,
+dd {
+  overflow-wrap: anywhere;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--indigo);
+}
+
+button,
+input,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+
+button,
+summary {
+  cursor: pointer;
+}
+
+fieldset {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--indigo);
+  outline-offset: 3px;
+}
+
+/* Headings receive focus from scripts only, so they need no ring. */
+h2:focus,
+main:focus {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
